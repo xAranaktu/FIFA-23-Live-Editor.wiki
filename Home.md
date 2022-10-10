@@ -18,3 +18,11 @@ For now this tool allows you to:
 - Edit Database (only tables that are part of the squadfile)
 
 If you don't know how to use tool, Check [Getting Started](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Getting-Started) Guide, [FAQ](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Frequently-asked-questions) and tutorials on the sidebar.
+
+***
+
+![](https://i.imgur.com/W6lPg65.jpeg)
+![](https://i.imgur.com/o1naouS.png)
+![](https://i.imgur.com/0grWO3A.png)
+![](https://i.imgur.com/4JGPfWK.png)
+![](https://i.imgur.com/pwfIyfs.png)
