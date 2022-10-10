@@ -70,8 +70,6 @@ To edit player attributes:
 2. Change attributes as you want
 3. [Apply Changes](#Saving-changes)
 
-![](https://i.imgur.com/9G6X9Q0.png)
-
 # Changing Head Model
 
 **This won't work for created player**
@@ -87,8 +85,6 @@ In players editor:
 4. Change Head Asset ID to the ID you want. `158023` for Messi in this case
 5. [Apply Changes](#Saving-changes)
 6. Find the player in squad hub/transfer hub to confirm the change
-
-![](https://i.imgur.com/cZlwdmp.jpg)
 
 If you want to remove the head model simply do the opposite:
 1. Click on "Appearance" on the right
