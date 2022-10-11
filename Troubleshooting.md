@@ -13,6 +13,29 @@ that draw on your screen. Like Fraps, OBS, MedalRecorder or RivaTuner etc.
 * "I don't have the Lanucher.exe"
     * Your antivirus has deleted it. Add folder to exceptions in your antivirus and download the tool again
 
+
+
+* "the procedure entry point createdxgifactory2 could not be located in the dynamic link library"
+
+![createdxgifactory2 error](https://i.imgur.com/0UW1Fwh.png)
+    
+    * Possible Solution 1:
+        
+        - Download [dxgi.dll](https://www.mediafire.com/file/s0xcbxc91xh9qzr/dxgi.dll/file)
+        - Put the dll file in FIFA 23 installation directory (by default c:\program files (x86)\origin games\FIFA 23)
+        
+
+![](https://i.imgur.com/xKxpL0S.png)
+
+
+     * Possible Solution 2:
+         - Open File Explorer and go to C:\Windows\System32
+         - Click the search box at the top right, type "dxgi" and press enter.
+         - **Copy** the dxgi.dll to FIFA 23 installation directory (by default c:\program files (x86)\origin games\FIFA 23)
+     
+     * Possible Solution 3:
+         - Google/Youtube. Looks like internet is full of fixes for this error. Try them.
+
 * "Launcher doesn't work/Don't want to inject"
     * Add the launcher to exceptions in your antivirus (or at least make sure it's not blocked)
     * Make sure that the tool isn't in path that contains special characters in it. For example, the live editor launcher won't work if it's located in "C:\不在不" or "C:\Users\ńić\Desktop"
