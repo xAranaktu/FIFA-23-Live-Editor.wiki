@@ -57,12 +57,11 @@ After unziping/installing your folder with the tool should look like this:
 
 # Launching FIFA 23 Live Editor
 1. Run `Launcher.exe`
-2. Make sure `Auto Inject` is checked
-3. Press `Run Game` or manually run game from Origin/EA App
-4. After the game initialise it will try to connect to EA servers. You need to cancel the connection as the game never will be able to reach the servers with the Live Editor.
+2. Press `Run Game` or manually run game from Origin/EA App
+3. After the game initialise it will try to connect to EA servers. You need to cancel the connection as the game never will be able to reach the servers with the Live Editor.
 
 ![](https://i.imgur.com/vVMi9ye.png)
 
-5. The Live Editor menu should appear withing a few seconds after you enter main menu. (Press F9 to hide it, or go to View -> Hide Live Editor)
+4. The Live Editor menu should appear withing a few seconds after you enter main menu. (Press F9 to hide it, or go to View -> Hide Live Editor)
 
 ![](https://i.imgur.com/dNvLNyP.png)
