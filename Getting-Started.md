@@ -23,11 +23,22 @@ You are using the tool at your own risk.
 - Go offline mode on Origin, or turn off your internet if you can
 
 # Running the game without EAAC
-First things first, to run the game without EA Anticheat you need to turn it off (it's that simple!)
+First things first, to run the game without EA Anticheat you need to turn it off (it's that simple!).
+This can be done by editing `installerdata` file.
+Don't change anything that isn't mentioned below. 
+**This change may break your game installation** if you do something incorrectly and you may be forced to reinstall EA App/Origin, maybe you will need to repair the game or maybe even reinstall the game. So, check twice you edited the `installerdata` correctly.
 
 1. Go to your game install dir -> `__Installer`
-2. Open `installerdata.xml` with notepad
-3. Edit line `89` (for trial it's line `61`), change:
+2. Open `installerdata.xml` (or just `installerdata` if you have hidden file extensions in your system) with notepad
+3. Edit line `61`change:
+```
+<filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]EAAntiCheat.GameServiceLauncher.exe</filePath>
+```
+To:
+```
+<filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]FIFA23.exe</filePath>
+```
+4. Edit line `89`change:
 ```
 <filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]EAAntiCheat.GameServiceLauncher.exe</filePath>
 ```
@@ -35,8 +46,11 @@ To:
 ```
 <filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]FIFA23.exe</filePath>
 ``` 
-4. Save the file
-5. If you are using EA App - Clear Cache
+5. Save the file. If your system says you don't have permissions then open notepad as administrator and edit the file again.
+That's how your file should look like after the change (make sure also you didn't messed anything else, even indent is important)
+![](https://i.imgur.com/W0FFswC.png)
+
+6. If you are using EA App - Clear Cache
 
 ![](https://i.imgur.com/lXnfemG.png)
 
