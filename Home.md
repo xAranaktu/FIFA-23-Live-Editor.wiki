@@ -1,4 +1,8 @@
-### Welcome to the FIFA-23-Live-Editor wiki!
+### Welcome to the FIFA 23 Live Editor wiki!
+
+- [Changes in latest version of the tool](https://raw.githubusercontent.com/xAranaktu/FIFA-23-Live-Editor/main/changelog.txt)
+- [FIFA 23 Live Editor & Cheat Table Development Board](https://bit.ly/F23-LE-CT-DEV-BOARD)
+- [FIFA 23 Live Editor & Cheat Table Release Schedule](https://bit.ly/F23-Projects-Release-Schedule)
 
 My plans for Live Editor is to make all in one tool.
 It's dedicated for single player manager career mode, but there are some dedicated features for player career mode too.
