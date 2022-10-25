@@ -13,6 +13,9 @@ that draw on your screen. Like Fraps, OBS, MedalRecorder or RivaTuner etc.
 * "I don't have the Lanucher.exe"
     * Your antivirus has deleted it. Add folder to exceptions in your antivirus and download the tool again
 
+* "Your files need repairing / Your game failed to launch"
+   * ![](https://i.imgur.com/6wsHIJ8.png)
+   * Looks like it's no longer possible to modify the installerdata.xml while using EA App. For now the only supported platform is Origin (and Steam+Origin). Install Origin and use it instead of EA App. If you want find Origin installer then you can download it from [here](https://www.mediafire.com/file/862xjkdd37u0ryk/OriginThinSetup.exe/file)
 
 
 * "the procedure entry point createdxgifactory2 could not be located in the dynamic link library"
