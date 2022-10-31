@@ -5,11 +5,12 @@
 - [Running the game without EAAC](#running-the-game-without-eaac)
 - [Installing FIFA 23 Live Editor](#installing-fifa-23-live-editor)
 - [Launching FIFA 23 Live Editor](#launching-fifa-23-live-editor)
+- [Launching FIFA 23 Live Editor with FIFA Mod Manager Mods](#launching-fifa-23-live-editor-with-fifa-mod-manager-mods)
 
 # Getting Started
 This is a brief walk-through tutorial that illustrates how to run and use FIFA 23 Live Editor. 
 
-[Video](https://youtu.be/GuJR8lP1UcM) that you can follow if you need to
+[Video](https://youtu.be/PMIY68Gp8xw) that you can follow if you need to
 
 In case of any problems check [Troubleshooting](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Troubleshooting)
 
@@ -20,39 +21,11 @@ You are using the tool at your own risk.
 # Safety Measures
 
 - Turn off game updates, so if EA will update the game you still will be able to use the tool.
-- Go offline mode on Origin, or turn off your internet if you can
+- Go offline mode on Steam/EA App/Origin, or turn off your internet if you can
 
 # Running the game without EAAC
-First things first, to run the game without EA Anticheat you need to turn it off (it's that simple!).
-This can be done by editing `installerdata` file.
-Don't change anything that isn't mentioned below. 
-**This change may break your game installation** if you do something incorrectly and you may be forced to reinstall EA App/Origin, maybe you will need to repair the game or maybe even reinstall the game. So, check twice you edited the `installerdata` correctly.
 
-1. Go to your game install dir -> `__Installer`
-2. Open `installerdata.xml` (or just `installerdata` if you have hidden file extensions in your system) with notepad
-3. Edit line `61`change:
-```
-<filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]EAAntiCheat.GameServiceLauncher.exe</filePath>
-```
-To:
-```
-<filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]FIFA23.exe</filePath>
-```
-4. Edit line `89`change:
-```
-<filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]EAAntiCheat.GameServiceLauncher.exe</filePath>
-```
-To:
-```
-<filePath>[HKEY_LOCAL_MACHINE\SOFTWARE\EA Sports\FIFA 23\Install Dir]FIFA23.exe</filePath>
-``` 
-5. Save the file. If your system says you don't have permissions then open notepad as administrator and edit the file again.
-That's how your file should look like after the change (make sure also you didn't messed anything else, even indent is important)
-![](https://i.imgur.com/W0FFswC.png)
-
-6. If you are using EA App - Clear Cache
-
-![](https://i.imgur.com/lXnfemG.png)
+Live Editor v23.1.0.3 and newer is using fake `EAAntiCheat.GameServiceLauncher.exe` to run the game without starting the real anticheat. The fake `EAAntiCheat.GameServiceLauncher.exe` will be automatically copied to your game installation dir by the live editor launcher. When you will close Live Editor launcher then it will automatically restore original `EAAntiCheat.GameServiceLauncher.exe`.
 
 # Installing FIFA 23 Live Editor
 To "install" FIFA 23 Live Editor you need to download [latest version of it](https://www.patreon.com/xAranaktu/posts?filters%5Btag%5D=Live%20Editor%2023)
@@ -71,11 +44,20 @@ After unziping/installing your folder with the tool should look like this:
 
 # Launching FIFA 23 Live Editor
 1. Run `Launcher.exe`
-2. Press `Run Game` or manually run game from Origin/EA App
+2. Press `Run Game` or manually run game from Steam/Origin/EA App
 3. After the game initialise it will try to connect to EA servers. You need to cancel the connection as the game never will be able to reach the servers with the Live Editor.
 
 ![](https://i.imgur.com/vVMi9ye.png)
 
-4. The Live Editor menu should appear withing a few seconds after you enter main menu. (Press F9 to hide it, or go to View -> Hide Live Editor)
+4. The Live Editor menu should appear withing a few seconds after you enter main menu. To be able to interact with the game press F9 to hide live editor, or go to View -> Hide Live Editor)
 
 ![](https://i.imgur.com/dNvLNyP.png)
+
+
+# Launching FIFA 23 Live Editor with FIFA Mod Manager Mods
+
+Make sure you have Live Editor v23.1.0.4 or newer. Older versions may not work.
+
+You can use Live Editor with the FIFA Mod Manager Mods.
+All you need to do is to run the FIFA Live Editor launcher before you open mod manager. Then instead of pressing run game button just run the game via mod manager or whatever method they recommend to run the game with mods.
+
