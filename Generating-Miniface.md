@@ -1,7 +1,7 @@
 With the Live Editor you can generate the minifaces for your players. 
 The tool is using the `Player Capture System` created by EA that game is using for generating the miniface for your created player or homegrown talent.
 
-If you want to use custom picture, check the [Importing Miniface Guide](https://github.com/xAranaktu/FIFA-22-Live-Editor/wiki/Importing-Miniface)
+If you want to use custom picture, check the [Importing Miniface Guide](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Importing-Miniface)
 
 # How to generate the miniface
 
