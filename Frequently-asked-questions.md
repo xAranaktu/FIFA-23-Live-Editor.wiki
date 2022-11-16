@@ -26,6 +26,8 @@
 
 * __How can I run Live Editor with FIFA Editor Tool/Mod Manager?__
    - Run Live Editor launcher and then instead of pressing "Run Game" button in it just start the game via FIFA Editor Tool.
+  - If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FIFA
+  - ![](https://i.imgur.com/tWFedNb.png)
 
 * __What are legacy files?__
   - Legacy files are all files that you can find in "Legacy File Browser". Minifaces, crests, minikits, database, .ini files and much more. Unfortunately head models, kits or shoes aren't there, so it's not possible to modify them with this tool.

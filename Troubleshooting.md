@@ -15,7 +15,10 @@ that draw on your screen. Like Fraps, OBS, MedalRecorder or RivaTuner etc.
 
 * "Your files need repairing / Your game failed to launch"
    * ![](https://i.imgur.com/6wsHIJ8.png)
-   * Looks like it's no longer possible to modify the installerdata.xml while using EA App. For now the only supported platform is Origin (and Steam+Origin). Install Origin and use it instead of EA App. If you want find Origin installer then you can download it from [here](https://www.mediafire.com/file/862xjkdd37u0ryk/OriginThinSetup.exe/file)
+   * Try to:
+       - Reinstall anticheat
+       - Repair the game
+       - Reinstall the game
 
 
 * "the procedure entry point createdxgifactory2 could not be located in the dynamic link library"
@@ -38,3 +41,24 @@ that draw on your screen. Like Fraps, OBS, MedalRecorder or RivaTuner etc.
     * Add the launcher to exceptions in your antivirus (or at least make sure it's not blocked)
     * Make sure that the tool isn't in path that contains special characters in it. For example, the live editor launcher won't work if it's located in "C:\不在不" or "C:\Users\ńić\Desktop"
     * If you still can't make my launcher work, try other DLL injector. Read [Using other DLL injectors](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Using-other-DLL-Injectors) Guide
+
+* "Can't run live editor with mod manager"
+    * To run live editor with mod manager first start the live editor launcher and then run the game via mod manager. If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FIFA
+    * ![](https://i.imgur.com/tWFedNb.png)
+
+* "I can't enter World Cup mode"
+    * World Cup mode doesn't work with live editor because it requires internet connection to download the updates when you enter it.
+
+* "No walkout/chants sound"
+    * Chants are disabled in game to "fix" for the bugged sound. You can enable them in settings if you prefer to play with robotic chants.
+    * ![](https://i.imgur.com/Ius6deL.png)
+
+* "Game starts but the live editor doesn't appear in game"
+    * Try to increase the delay in live editor launcher. By how much it's individual, for some 3000ms is fine, for other it will be 5000ms and for someone other it may befor example 10000ms. Try different values unless you find one that works for you
+    * ![](https://i.imgur.com/2hywnko.png)
+
+* "EA Anticheat still starts even if I run the game via live editor"
+    * Try to increase the delay in live editor launcher. By how much it's individual, for some 3000ms is fine, for other it will be 5000ms and for someone other it may befor example 10000ms. Try different values unless you find one that works for you
+    * ![](https://i.imgur.com/2hywnko.png)
+    * You can also try to manually copy fake `EAAntiCheat.GameServiceLauncher.exe` into your game installation dir and replace the original one. You can find fake `EAAntiCheat.GameServiceLauncher.exe` in folder with live editor -> `FakeEAACLauncher` -> `EAAntiCheat.GameServiceLauncher.exe`
+    * ![](https://i.imgur.com/szlJ1xs.png)
