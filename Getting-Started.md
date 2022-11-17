@@ -56,8 +56,11 @@ After unziping/installing your folder with the tool should look like this:
 
 # Launching FIFA 23 Live Editor with FIFA Mod Manager Mods
 
-Make sure you have Live Editor v23.1.0.4 or newer. Older versions may not work.
+Make sure you have Live Editor v23.1.0.8 or newer. Older versions may not work.
 
 You can use Live Editor with the FIFA Mod Manager Mods.
 All you need to do is to run the FIFA Live Editor launcher before you open mod manager. Then instead of pressing run game button just run the game via mod manager or whatever method they recommend to run the game with mods.
 
+If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FIFA
+
+![](https://i.imgur.com/tWFedNb.png)
