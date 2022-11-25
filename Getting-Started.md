@@ -10,8 +10,6 @@
 # Getting Started
 This is a brief walk-through tutorial that illustrates how to run and use FIFA 23 Live Editor. 
 
-[Video](https://youtu.be/PMIY68Gp8xw) that you can follow if you need to
-
 In case of any problems check [Troubleshooting](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Troubleshooting)
 
 # Disclaimer
