@@ -15,7 +15,7 @@ For play-off rounds try to use [fixtures editor](https://github.com/xAranaktu/FI
 
 - Open `Standings` Tab
 
-[](https://i.imgur.com/1c1XzYk.png)
+![](https://i.imgur.com/1c1XzYk.png)
 
 If you want to move the team up or down in the table then you should focus on `OVERALL` tab.
 Use the "+" to add or "-" to substract points.
