@@ -10,20 +10,6 @@ Most important things you need to know:
 
 # How to ban team
 
-- Run the FIFA 23 Live Editor. ([Getting Started Guide](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Getting-Started))
-- Press F9 on your keyboard to open the menu
-- From `Window` click on `Features`
-
-![](https://i.imgur.com/jInRWOc.png)
-
-- Open `Teams`
-
-![](https://i.imgur.com/iCcAksz.png)
-
-- Wait a moment until the tool load the players
-- Find Player and Click on `Edit` icon to start editing him
-
-![](https://i.imgur.com/MfreDQX.png)
 
 - From menu bar click on `Team` -> `Transfer Ban`.
 
