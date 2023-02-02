@@ -2,6 +2,11 @@
 - [Make Backups](#make-backups)
 - [Editing teams in Squad File](#editing-teams-in-squad-file)
 - [Open Team Editor](#open-team-editor)
+- [Changing Manager Head Model](#changing-manager-head-model)
+- [Changing Formation](#changing-formation)
+- [Transfer Bans](#transfer-bans)
+- [Editing Standings](#editing-standings)
+- [Editing Fixtures](#editing-fixtures)
 - [Saving changes](#saving-changes)
 
 The FIFA Live Editor tool is designed to work in **Manager Career Mode**. 
@@ -46,6 +51,50 @@ To open team editor:
 ![](https://i.imgur.com/MfreDQX.png)
 
 ![](https://i.imgur.com/KsVAhZb.png)
+
+# Changing Manager Head Model
+
+If you want to change headmodel of one of your manager to Messi head model for example you will need his head model ID.
+Head Model IDs are the same as the playerids. You can find the IDs in [this Google Spreadsheet](https://bit.ly/FIFA-23-IDs)
+So, Messi headmodel is is `158023`.
+
+- When in team editor, click on `Manager` tab
+
+![](https://i.imgur.com/3mEf7zc.png)
+
+- (Only for user team) ManagerID - I set this value to `99999`, but you  can use any id that is unique and ofc. it's not equal to **9999**. **This change will make manager un-editable in game** whenever you will enter "Edit Manager" in-game you will see some generic guy, but during matches everything should work fine as you changed.
+
+- Change Has High Quality Head to `Yes`
+- Change Head Class to `Specific`
+- Change Head Asset ID to the ID you want. `158023` for Messi in this case
+- [Apply Changes](#Saving-changes)
+
+If you want to remove the head model then you need to do the opposite, so:
+
+- (Only for user team) ManagerID - I set this value to `9999`
+- Change Has High Quality Head to `No`
+- Change Head Class to `Generic`
+- Change Head Asset ID to `0` case
+- [Apply Changes](#Saving-changes)
+
+![](https://i.imgur.com/xRUzuNl.png)
+
+# Changing Formation
+
+Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Formation-Editor) 
+
+# Transfer Bans
+
+Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Transfer-Bans)
+
+# Editing Standings
+
+Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Standings)
+
+# Editing Fixtures
+
+Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Fixtures)
+
 
 # Saving changes
 

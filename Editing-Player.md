@@ -81,7 +81,7 @@ So, Messi headmodel is is `158023`.
 In players editor:
 1. Click on `Appearance` Tab
 2. Change Has High Quality Head to "Yes"
-3. Change Head Class to "0"
+3. Change Head Class to "Specific"
 4. Change Head Asset ID to the ID you want. `158023` for Messi in this case
 5. [Apply Changes](#Saving-changes)
 6. Find the player in squad hub/transfer hub to confirm the change
@@ -89,7 +89,7 @@ In players editor:
 If you want to remove the head model simply do the opposite:
 1. Click on "Appearance" on the right
 2. Change Has High Quality Head to "No"
-3. Change Head Class to "1"
+3. Change Head Class to "Generic"
 4. Change Head Asset ID to "0"
 5. [Apply Changes](#Saving-changes)
 6. Find the player in squad hub/transfer hub to confirm the change

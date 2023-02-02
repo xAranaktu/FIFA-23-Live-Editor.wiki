@@ -10,6 +10,7 @@ Most important things you need to know:
 
 # How to ban team
 
+- Open Team Editor as mentioned in [Editing Team](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Team#open-team-editor)
 
 - From menu bar click on `Team` -> `Transfer Ban`.
 
