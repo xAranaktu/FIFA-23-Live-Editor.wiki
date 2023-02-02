@@ -40,7 +40,6 @@ that draw on your screen. Like Fraps, OBS, MedalRecorder or RivaTuner etc.
 * "Launcher doesn't work/Don't want to inject"
     * Add the launcher to exceptions in your antivirus (or at least make sure it's not blocked)
     * Make sure that the tool isn't in path that contains special characters in it. For example, the live editor launcher won't work if it's located in "C:\不在不" or "C:\Users\ńić\Desktop"
-    * If you still can't make my launcher work, try other DLL injector. Read [Using other DLL injectors](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Using-other-DLL-Injectors) Guide
 
 * "Can't run live editor with mod manager"
     * To run live editor with mod manager first start the live editor launcher and then run the game via mod manager. If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FIFA
