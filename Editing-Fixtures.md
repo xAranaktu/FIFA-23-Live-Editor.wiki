@@ -16,6 +16,8 @@ This allows you to [reschedule games](#rescheduling-games) and [match-fix](#matc
 
 # Rescheduling Games
 
+In general I don't consider this as an safe operation. Many thing may go wrong, do it only if you really need this for some reason. Otherwise, stay away from it if you don't want to break your career save.
+
 To reschedule the game you ofc. need to change its date.
 
 ![](https://i.imgur.com/tzndTYc.png)
