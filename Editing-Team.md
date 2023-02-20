@@ -7,6 +7,8 @@
 - [Transfer Bans](#transfer-bans)
 - [Editing Standings](#editing-standings)
 - [Editing Fixtures](#editing-fixtures)
+- [Editing Kits](#editing-kits)
+- [Editing Stadium](#editing-stadium)
 - [Saving changes](#saving-changes)
 
 The FIFA Live Editor tool is designed to work in **Manager Career Mode**. 
@@ -94,6 +96,14 @@ Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-
 # Editing Fixtures
 
 Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Fixtures)
+
+# Editing Kits
+
+Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Kits)
+
+# Editing Stadium
+
+Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Stadium)
 
 
 # Saving changes
