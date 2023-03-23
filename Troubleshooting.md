@@ -41,6 +41,13 @@ that draw on your screen. Like Fraps, OBS, MedalRecorder or RivaTuner etc.
     * Add the launcher to exceptions in your antivirus (or at least make sure it's not blocked)
     * Make sure that the tool isn't in path that contains special characters in it. For example, the live editor launcher won't work if it's located in "C:\不在不" or "C:\Users\ńić\Desktop"
 
+* "CreateProcess failed, error code 740 The requested operation requires eleveation"
+* ![](https://i.imgur.com/0fhjOuF.png)
+    * Must probably you are running the game as admin. To solve this:
+         * Go to directory where you have your game installed -> Right click on "FIFA23.exe" -> Properties -> Compatibility -> Uncheck "Run this program as an administrator" -> Apply
+         * ![](https://i.imgur.com/eoPPEFw.png)
+         * You may need to do the same for FIFA23_Trial, EA Desktop app, and EAAntiCheat.GameServiceLauncher.exe  
+    * If that won't help then google "CreateProcess error 740" as it's common problem with privilages and you will probably find an alternative solution somewhere.
 * "Can't run live editor with mod manager"
     * To run live editor with mod manager first start the live editor launcher and then run the game via mod manager. If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FIFA
     * ![](https://i.imgur.com/tWFedNb.png)
