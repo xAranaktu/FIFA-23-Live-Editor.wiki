@@ -42,5 +42,4 @@
 
 * __How to change Live Editor Mods Directory?__
     - Run the game with live editor and while in main menu press F9 to show it. Then in top left corner click on Windows -> Settings, in settings open "Directories" and change root directory for live editor mods. Make sure you have picked destination that contains only UTF-8 characters and it doesn't require admin rights for reading & writing.
-
-![](https://i.imgur.com/IdAqWwG.png)
+    - ![](https://i.imgur.com/IdAqWwG.png)
