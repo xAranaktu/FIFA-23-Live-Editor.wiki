@@ -74,7 +74,7 @@ If you are one of them then read these again:
 
 # Importing multiple minifaces
 
-The Live Editor is loading the minifaces from your game folder installation folder -> `LiveEditorMods\root\Legacy\data\ui\imgAssets\heads`
+The Live Editor is loading the minifaces from your game folder installation folder -> `LiveEditorMods\root\Legacy\data\ui\imgAssets\heads` (In Live Editor v23.1.2.4 and newer the minifaces are stored in `C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads`)
 
 You need to run the live editor at least once to have the `LiveEditorMods` folder.
 
@@ -87,4 +87,4 @@ For example, if you want to add face for `Dino Visser (ID: 256318)` then put the
 
 # Deleting imported minifaces
 
-Delete the images you don't want from `LiveEditorMods\root\Legacy\data\ui\imgAssets\heads` 
+Delete the images you don't want from `LiveEditorMods\root\Legacy\data\ui\imgAssets\heads` (In Live Editor v23.1.2.4 and newer the minifaces are stored in `C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads`)

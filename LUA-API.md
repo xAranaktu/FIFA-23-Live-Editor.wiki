@@ -159,7 +159,7 @@ end
 ## GetCompetitionNameByID
 
 Get Competition name by ID.
-The name is loaded from "IdMap.json" file, from "compids" key. You can add there your custom competitions.
+The name is loaded from "id_map.json" file, from "compids" key. You can add there your custom competitions.
 
 ### Syntax
 ```
@@ -189,7 +189,7 @@ Log(GetCompetitionNameByID(22222))
 ## GetCompetitionNameByObjID
 
 Get Competition name by Object ID.
-The name is loaded from "IdMap.json" file, from "compobjids" key. You can add there your custom competitions.
+The name is loaded from "id_map.json" file, from "compobjids" key. You can add there your custom competitions.
 
 ### Syntax
 ```
@@ -643,7 +643,7 @@ end
 ```
 ```
 > GetPlayerStats - N of items: 3
-> Pierluigi Gollini (ID: 211515) in Competition: FIFA World Cup‚Ñ¢ - Goals: 0
+> Pierluigi Gollini (ID: 211515) in Competition: FIFA World Cupô - Goals: 0
 > Pierluigi Gollini (ID: 211515) in Competition: EC Qualifiers - Goals: 0
 > Pierluigi Gollini (ID: 211515) in Competition: UECL - Goals: 0
 ```
@@ -1038,8 +1038,8 @@ None
 
 ### Example
 ```
--- Juan Camilo Hern√°ndez will immediately back to Watford (if he is loaned out in your career)
-playerid = 237034 -- Juan Camilo Hern√°ndez
+-- Juan Camilo Hern·ndez will immediately back to Watford (if he is loaned out in your career)
+playerid = 237034 -- Juan Camilo Hern·ndez
 if (IsPlayerLoanedOut(playerid)) then
     TerminateLoan(playerid) 
 end
@@ -1065,8 +1065,8 @@ none
 
 ### Example
 ```
--- Delete Juan Camilo Hern√°ndez presigned contract(if he has one)
-playerid = 237034 -- Juan Camilo Hern√°ndez
+-- Delete Juan Camilo Hern·ndez presigned contract(if he has one)
+playerid = 237034 -- Juan Camilo Hern·ndez
 if (IsPlayerPresigned(playerid)) then
     DeletePresignedContract(playerid)
 end
@@ -1090,8 +1090,8 @@ Type: **Bool**
 
 ### Example
 ```
--- Check if Juan Camilo Hern√°ndez is loaned out
-playerid = 237034 -- Juan Camilo Hern√°ndez
+-- Check if Juan Camilo Hern·ndez is loaned out
+playerid = 237034 -- Juan Camilo Hern·ndez
 if (IsPlayerLoanedOut(playerid)) then
     Log("Player is Loaned out")
 else
@@ -1118,8 +1118,8 @@ Type: **Bool**
 
 ### Example
 ```
--- Juan Camilo Hern√°ndez will immediately back to Watford (if he is loaned out in your career)
-playerid = 237034 -- Juan Camilo Hern√°ndez
+-- Juan Camilo Hern·ndez will immediately back to Watford (if he is loaned out in your career)
+playerid = 237034 -- Juan Camilo Hern·ndez
 if (IsPlayerPresigned(playerid)) then
     Log("Player is presigned")
 else
@@ -1645,7 +1645,8 @@ void
 if not IsInCM() then return end
 
 -- Path is relative to the game installation directory
-PlayerCaptureSetOutputDirectory("LiveEditorMods\\root\\Legacy\\data\\ui\\imgAssets\\heads")
+-- <default> means that the minifaces will be generated to your current Live Editor Mods directory (C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads if you didn't changed it')
+PlayerCaptureSetOutputDirectory("<default>")
 
 -- 0 - Head and shoulders
 -- 1 - Head
@@ -1691,7 +1692,8 @@ void
 if not IsInCM() then return end
 
 -- Path is relative to the game installation directory
-PlayerCaptureSetOutputDirectory("LiveEditorMods\\root\\Legacy\\data\\ui\\imgAssets\\heads")
+-- <default> means that the minifaces will be generated to your current Live Editor Mods directory (C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads if you didn't changed it')
+PlayerCaptureSetOutputDirectory("<default>")
 
 -- 0 - Head and shoulders
 -- 1 - Head
@@ -1739,7 +1741,8 @@ void
 if not IsInCM() then return end
 
 -- Path is relative to the game installation directory
-PlayerCaptureSetOutputDirectory("LiveEditorMods\\root\\Legacy\\data\\ui\\imgAssets\\heads")
+-- <default> means that the minifaces will be generated to your current Live Editor Mods directory (C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads if you didn't changed it')
+PlayerCaptureSetOutputDirectory("<default>")
 
 -- 0 - Head and shoulders
 -- 1 - Head
@@ -1796,7 +1799,8 @@ void
 if not IsInCM() then return end
 
 -- Path is relative to the game installation directory
-PlayerCaptureSetOutputDirectory("LiveEditorMods\\root\\Legacy\\data\\ui\\imgAssets\\heads")
+-- <default> means that the minifaces will be generated to your current Live Editor Mods directory (C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads if you didn't changed it')
+PlayerCaptureSetOutputDirectory("<default>")
 
 -- 0 - Head and shoulders
 -- 1 - Head
@@ -1843,7 +1847,8 @@ void
 if not IsInCM() then return end
 
 -- Path is relative to the game installation directory
-PlayerCaptureSetOutputDirectory("LiveEditorMods\\root\\Legacy\\data\\ui\\imgAssets\\heads")
+-- <default> means that the minifaces will be generated to your current Live Editor Mods directory (C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads if you didn't changed it')
+PlayerCaptureSetOutputDirectory("<default>")
 
 -- 0 - Head and shoulders
 -- 1 - Head
@@ -1892,7 +1897,8 @@ void
 if not IsInCM() then return end
 
 -- Path is relative to the game installation directory
-PlayerCaptureSetOutputDirectory("LiveEditorMods\\root\\Legacy\\data\\ui\\imgAssets\\heads")
+-- <default> means that the minifaces will be generated to your current Live Editor Mods directory (C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads if you didn't changed it')
+PlayerCaptureSetOutputDirectory("<default>")
 
 -- 0 - Head and shoulders
 -- 1 - Head

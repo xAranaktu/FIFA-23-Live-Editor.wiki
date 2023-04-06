@@ -47,3 +47,4 @@ So, to unban team/league/everyone click on corresponding button.
 
 * __Where the info about transfer bans is stored?__
     - The file is called `transfer_bans.json` and it's stored in YOUR_GAME_INSTALATION_DIR -> `LiveEditorMods\CareerData\YOUR_SAVE_UID`
+    (In Live Editor v23.1.2.4  the `transfer_bans.json` is stored in `C:\FIFA 23 Live Editor\mods\CareerData\YOUR_SAVE_UID`)

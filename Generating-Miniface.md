@@ -40,11 +40,12 @@ To open player editor:
 
 * **Where the generated minifaces are stored?**
   - By default in your game installation dir -> `LiveEditorMods\root\Legacy\data\ui\imgAssets\heads`
+  - In Live Editor v23.1.2.4 and newer the minifaces are stored in `C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads`
 
 ![](https://i.imgur.com/KIYXcaF.png)
 
 * **How can I delete generated minifaces?**
-  - Simply by pressing "Delete miniface" in top right corner in player editor, or by deleting the file from game installation dir -> `LiveEditorMods\root\Legacy\data\ui\imgAssets\heads`
+  - Simply by pressing "Delete miniface" in top right corner in player editor, or by deleting the file from game installation dir -> `LiveEditorMods\root\Legacy\data\ui\imgAssets\heads` (In Live Editor v23.1.2.4 and newer the minifaces are stored in `C:\FIFA 23 Live Editor\mods\root\Legacy\data\ui\imgAssets\heads`)
 
 
 

@@ -4,6 +4,8 @@
 2. From there navigate to `LiveEditorMods\root\Legacy` (If you don't have these folders then create them). This is equivalent of the FIFA->Legacy Viewer in frosty.
 3. To add or replace files you just need to recreate the path to the file in `LiveEditorMods\root\Legacy`.
 
+In Live Editor v23.1.2.4 and newer the Legacy structure can be found in `C:\FIFA 23 Live Editor\mods\root\Legacy`
+
 # How to add/replace miniface
 
 [Tutorial by @Soup](https://www.reddit.com/r/FifaCareers/comments/hnho99/how_i_set_my_players_minifaces_to_their_ingame/)
