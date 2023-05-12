@@ -7,6 +7,7 @@
     * [Editing Player](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Player)
     * [Editing Team](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Team)
     * [Player Transfers](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Player-Transfers)
+    * [Advanced Filters](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Advanced-Filters)
     * [Generating Miniface](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Generating-Miniface)
     * [Importing Miniface](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Importing-Miniface)
     * [Modding Legacy Files](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Modding-legacy-files)
