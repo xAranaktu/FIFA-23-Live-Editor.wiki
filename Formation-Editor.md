@@ -1,7 +1,3 @@
-Currently this feature allows you to change formation of a team controlled by CPU, for example from 4-3-3 to 4-4-2.
-
-Swaping players may not work. For sure it won't work when you will face a team in fixuture as the CPU will decided best linup when you will proceed to the match.
-
 # How to open formation editor
 
 - Run the FIFA 23 Live Editor. ([Getting Started Guide](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Getting-Started))
@@ -30,6 +26,9 @@ Swaping players may not work. For sure it won't work when you will face a team i
 - After you save is loaded don't click anything in-game, just open formation editor
 - Change formation for all mentalities from 1 to 5
 
+Mentalities are sorted from Ultra Defensive to Ultra Offensive. Some teams may have less than 5 mentalities (I don't know why, the game just doesn't have more for some reason).
+Most probably the default mentality is always under `3` regardless how many mentalities the team have.
+
 ![](https://i.imgur.com/NP9V22x.png)
 
 - From menu bar in formation editor window click on `Data` -> `Save`
@@ -41,3 +40,22 @@ Swaping players may not work. For sure it won't work when you will face a team i
 - Exit career mode
 - Load the career you just saved
 - Now you should be able to see that the team is using new formation when you will play against them or when you will try to import their teamsheet.
+
+# How to Freeze Lineup
+
+This feature can be used in player career mode if you want to manage the starting lineup of your team.
+Can be also used in manager career mode to manually manage your next oponent starting lineup. May not work for the fixtures that you are not participating in.
+
+To freeze the lineup:
+1. Open formation editor for the team you want to edit.
+2. Swap players around on the "Pitch"
+3. Tick the "Freeze Lineup" checkbox
+
+![](https://i.imgur.com/hgMudda.png)
+
+4. Save changes in the formation editor (Data -> Save)
+
+![](https://i.imgur.com/zf5kCgK.png)
+
+Video Example:
+[![freeze_lineup_video](https://i.imgur.com/kYFl1ts.jpeg)](https://youtu.be/XvSDXyPsv4w)
