@@ -4,6 +4,7 @@
 - [Editing players in Squad File](#editing-players-in-squad-file)
 - [Open Player Editor](#open-player-editor)
 - [Editing attributes](#editing-attributes)
+- [Team Selection Bias](#team-selection-bias)
 - [Changing Head Model](#changing-head-model)
 - [Saving changes](#saving-changes)
 
@@ -93,6 +94,24 @@ If you want to remove the head model simply do the opposite:
 4. Change Head Asset ID to "0"
 5. [Apply Changes](#Saving-changes)
 6. Find the player in squad hub/transfer hub to confirm the change
+
+# Team Selection Bias
+
+In `Player Editor` -> `Other` you can find two fields:
+- `Selection Bias`
+    - Higher value means higher chance to be included in starting XI. `0` means no selection bias at all. Set on `1000` to ensure that player will always play.
+- `Position on Pitch`
+    - Position where the player will play. Leave `NONE` to let the Manager AI decide. `Selection Bias` must be higher than `0` to make this take effect.
+
+This is similar to [Freeze Lineup](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Formation-Editor#how-to-freeze-lineup), but instead of freezing lineup of 11 players, you can just ensure that 1, 2 or 3 players for example will be included in starting 11 and the rest will be decided by Manager AI.
+
+![](https://i.imgur.com/ubQ1sFJ.png)
+
+Probably it's ignored in games played between two CPU teams. 
+Use this only in player career mode or in manager career mode to edit your next oponnent starting 11
+
+
+After you have changed the selection bias, [Apply Changes](#Saving-changes) and make sure you have saved the selection bias before you clicked on "Play Match" button in-game.
 
 # Saving changes
 
