@@ -63,4 +63,4 @@ All you need to do is to run the FIFA Live Editor launcher before you open mod m
 
 If somehow the mods still don't apply then try to add Advanced Launch Option -> "-dataPath FIFAModData" in Origin/EA App for FIFA
 
-![](https://i.imgur.com/tWFedNb.png)
+![](https://i.imgur.com/l3rKT0U.png)
