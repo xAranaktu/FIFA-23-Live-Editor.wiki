@@ -11,3 +11,4 @@
     * [Generating Miniface](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Generating-Miniface)
     * [Importing Miniface](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Importing-Miniface)
     * [Modding Legacy Files](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Modding-legacy-files)
+    * [Disabling Game Updates & Rollbacking](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Game-Backup)
