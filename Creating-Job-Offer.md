@@ -32,6 +32,7 @@
 3. Click on `Team` in the menu bar and then `Create Job Offer` 
 
 ![](https://i.imgur.com/DJH4rHr.png)
+
 4. In-game go to `Browse Jobs` -> `International Jobs` and accept the job offer
 
 ![](https://i.imgur.com/A5Z6odc.png)
