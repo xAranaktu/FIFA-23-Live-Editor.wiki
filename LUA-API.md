@@ -1,6 +1,6 @@
 # FIFA LIVE EDITOR LUA DOCUMENTATION
 
-FIFA Live Editor is using Lua 5.3.4 (32 bit) as main scripting language. You can execute lua code by opening Features -> Lua Engine -> execute.
+FIFA Live Editor is using Lua 5.4.6 as main scripting language. You can execute lua code by opening Features -> Lua Engine -> execute.
 
 ![](https://i.imgur.com/blBXplH.png)
 
@@ -643,7 +643,7 @@ end
 ```
 ```
 > GetPlayerStats - N of items: 3
-> Pierluigi Gollini (ID: 211515) in Competition: FIFA World Cup™ - Goals: 0
+> Pierluigi Gollini (ID: 211515) in Competition: FIFA World Cupï¿½ - Goals: 0
 > Pierluigi Gollini (ID: 211515) in Competition: EC Qualifiers - Goals: 0
 > Pierluigi Gollini (ID: 211515) in Competition: UECL - Goals: 0
 ```
@@ -1038,8 +1038,8 @@ None
 
 ### Example
 ```
--- Juan Camilo Hernández will immediately back to Watford (if he is loaned out in your career)
-playerid = 237034 -- Juan Camilo Hernández
+-- Juan Camilo Hernï¿½ndez will immediately back to Watford (if he is loaned out in your career)
+playerid = 237034 -- Juan Camilo Hernï¿½ndez
 if (IsPlayerLoanedOut(playerid)) then
     TerminateLoan(playerid) 
 end
@@ -1065,8 +1065,8 @@ none
 
 ### Example
 ```
--- Delete Juan Camilo Hernández presigned contract(if he has one)
-playerid = 237034 -- Juan Camilo Hernández
+-- Delete Juan Camilo Hernï¿½ndez presigned contract(if he has one)
+playerid = 237034 -- Juan Camilo Hernï¿½ndez
 if (IsPlayerPresigned(playerid)) then
     DeletePresignedContract(playerid)
 end
@@ -1090,8 +1090,8 @@ Type: **Bool**
 
 ### Example
 ```
--- Check if Juan Camilo Hernández is loaned out
-playerid = 237034 -- Juan Camilo Hernández
+-- Check if Juan Camilo Hernï¿½ndez is loaned out
+playerid = 237034 -- Juan Camilo Hernï¿½ndez
 if (IsPlayerLoanedOut(playerid)) then
     Log("Player is Loaned out")
 else
@@ -1118,8 +1118,8 @@ Type: **Bool**
 
 ### Example
 ```
--- Juan Camilo Hernández will immediately back to Watford (if he is loaned out in your career)
-playerid = 237034 -- Juan Camilo Hernández
+-- Juan Camilo Hernï¿½ndez will immediately back to Watford (if he is loaned out in your career)
+playerid = 237034 -- Juan Camilo Hernï¿½ndez
 if (IsPlayerPresigned(playerid)) then
     Log("Player is presigned")
 else
