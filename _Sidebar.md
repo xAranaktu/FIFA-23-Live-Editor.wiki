@@ -6,7 +6,7 @@
 * Guides
     * [Editing Player](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Player)
     * [Editing Team](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Team)
-    * [Creating Job Offers](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Creating-Job_offer)
+    * [Creating Job Offers](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Creating-Job-offer)
     * [Player Transfers](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Player-Transfers)
     * [Advanced Filters](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Advanced-Filters)
     * [Generating Miniface](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Generating-Miniface)
