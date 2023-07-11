@@ -109,7 +109,7 @@ Visit [this page](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-
 # Saving changes
 
 After you edit team you need to save to let the game know that you edited something
-This can be done by clicking on `Team` -> `Save` in top left corner of the player editor window
+This can be done by clicking on `Team` -> `Save` in top left corner of the team editor window
 
 ![](https://i.imgur.com/5msj4LV.png)
 
