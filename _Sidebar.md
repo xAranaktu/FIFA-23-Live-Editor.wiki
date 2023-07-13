@@ -2,7 +2,7 @@
 * [Getting Started](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Getting-Started)
 * [F.A.Q](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Frequently-asked-questions)
 * [Troubleshooting](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Troubleshooting)
-* [LUA API](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/LUA-API)
+* [LUA API](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/LUA/v2/LUA-API)
 * Guides
     * [Editing Player](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Player)
     * [Editing Team](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/Editing-Team)
