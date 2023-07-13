@@ -16,6 +16,9 @@ The biggest improvements since previous version of my LUA API are:
 
 * [LE_VERSION](#LE_VERSION)
 
+## Global Objects
+* [MEMORY](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/LUA-API-v2-MEMORY)
+
 ## LE_VERSION
 
 A global variable (not a function) that holds a string containing the running Live Editor version.
