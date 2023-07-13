@@ -1,11 +1,16 @@
 # FIFA LIVE EDITOR LUA DOCUMENTATION
 
-FIFA Live Editor is using Lua 5.4.6 as main scripting language. You can execute lua code by opening Features -> Lua Engine -> execute.
+**PLEASE SWTICH TO [LUA API v2](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/LUA-API-v2)**
+
+**Functions listed on this page may soon stop working.**
+
+
+FIFA Live Editor is using [Lua 5.4.6](http://www.lua.org/manual/5.4/) as main scripting language. 
+You can execute lua code by opening Features -> Lua Engine -> execute.
 
 ![](https://i.imgur.com/blBXplH.png)
 
 Just for your info, Lua scripts created for cheat engine will not work.
-Also, LUA Engine allows you to switch between lua states to access also in-game lua functions. These functions aren't covered in this documentation.
 
 ## Functions
 
