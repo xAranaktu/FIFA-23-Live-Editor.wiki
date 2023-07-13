@@ -4,6 +4,10 @@ Provides access to the process memory.
 
 [memory.lua](https://github.com/xAranaktu/FIFA-23-Live-Editor/tree/main/lua/libs/v2/imports/memory.lua)
 
+## Fields
+
+This class doesn't have any fields.
+
 ## Methods
 
 *Writing to process memory:*
@@ -25,6 +29,7 @@ Provides access to the process memory.
 * [ReadFloat](#ReadFloat)
 * [ReadQword](#ReadQword)
 * [ReadPointer](#ReadPointer)
+* [ReadMultilevelPointer](#ReadMultilevelPointer)
 * [ReadString](#ReadString)
 
 ## WriteBytes
@@ -196,11 +201,282 @@ Returns *true* if the data was successfully written
 ```
 
 ## ReadBytes
+
+*Reads bytes from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+unsigned __int8[] MEMORY:ReadBytes(unsigned __int64 address, unsigned __int64 count)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | count | Number of bytes to read |
+
+> *Returns*
+
+Returns [unsigned __int8[]](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) (array of bytes) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadBytes
+```
+
 ## ReadChar
+
+*Reads byte/char from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+unsigned __int8 MEMORY:ReadChar(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns [unsigned __int8](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadChar
+```
+
 ## ReadBool
+
+*Reads bool from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+bool MEMORY:ReadBool(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns *bool* read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadBool
+```
+
 ## ReadShort
+
+*Reads short int from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+__int16 MEMORY:ReadShort(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns [__int16](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadShort
+```
+
 ## ReadInt
+
+*Reads int from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+__int32 MEMORY:ReadInt(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns [__int32](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadInt
+```
+
 ## ReadFloat
+
+*Reads float from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+float MEMORY:ReadFloat(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns [float](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadFloat
+```
+
 ## ReadQword
+
+*Reads qword from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+__int64 MEMORY:ReadQword(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns [__int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadQword
+```
+
 ## ReadPointer
+
+*Reads pointer from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+__int64 MEMORY:ReadPointer(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns [__int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadPointer
+```
+
+## ReadMultilevelPointer
+
+*Reads multi level pointer from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+__int64 MEMORY:ReadMultilevelPointer(unsigned __int64 address, unsigned __int32[] offsets)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+| [unsigned __int32[]](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | value | Array of offsets |
+
+
+> *Returns*
+
+Returns [__int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadMultilevelPointer
+```
+
 ## ReadString
+
+*Reads string from process at given memory address*
+*May crash your game if the given memory address is invalid*
+
+> *Declaration*
+
+```
+string MEMORY:ReadString(unsigned __int64 address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | address | Address from where the data should be read |
+
+
+> *Returns*
+
+Returns string read from the game process.
+
+> *Example*
+
+```
+-- MEMORY:ReadString
+```

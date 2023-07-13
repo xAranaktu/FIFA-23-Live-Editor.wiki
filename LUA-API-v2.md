@@ -17,6 +17,7 @@ The biggest improvements since previous version of my LUA API are:
 * [LE_VERSION](#LE_VERSION)
 
 ## Global Objects
+* [LOGGER](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/LUA-API-v2-LOGGER)
 * [MEMORY](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/LUA-API-v2-MEMORY)
 
 ## LE_VERSION
