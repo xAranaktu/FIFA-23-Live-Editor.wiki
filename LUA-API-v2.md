@@ -1,0 +1,21 @@
+# FIFA LIVE EDITOR LUA v2 DOCUMENTATION
+
+FIFA Live Editor is using [Lua 5.4.6](http://www.lua.org/manual/5.4/) as main scripting language.
+
+You can execute lua code by opening Features -> Lua Engine -> execute.
+
+## What's new in v2?
+
+The biggest improvements since previous version of my LUA API are:
+
+- OOP
+- Improved database operations performance
+- [Events](https://github.com/xAranaktu/FIFA-23-Live-Editor/wiki/LUA-API-v2-Events)
+
+## Global Variables
+
+* [LE_VERSION](#LE_VERSION)
+
+## LE_VERSION
+
+A global variable (not a function) that holds a string containing the running Live Editor version.
